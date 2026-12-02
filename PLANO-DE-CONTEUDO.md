@@ -162,7 +162,7 @@
 ## Estrutura de arquivos
 
 ```
-vibe-coding-completo/
+arckhe-vibe-coding-completo/
 ├── PLANO-DE-CONTEUDO.md
 ├── index.html                         # Landing (jornada + aparência + continuar)
 ├── assets/  learn.css · learn.js      # camada de aprendizagem (reaproveitada do curso anterior)
